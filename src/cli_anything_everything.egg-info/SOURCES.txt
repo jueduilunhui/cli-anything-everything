@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/cli_anything_everything/__init__.py
+src/cli_anything_everything/cli.py
+src/cli_anything_everything.egg-info/PKG-INFO
+src/cli_anything_everything.egg-info/SOURCES.txt
+src/cli_anything_everything.egg-info/dependency_links.txt
+src/cli_anything_everything.egg-info/entry_points.txt
+src/cli_anything_everything.egg-info/requires.txt
+src/cli_anything_everything.egg-info/top_level.txt
+src/cli_anything_everything/skills/SKILL.md
+tests/test_core.py

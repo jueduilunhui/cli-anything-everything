@@ -1,0 +1,2 @@
+[console_scripts]
+cli-anything-everything = cli_anything_everything.cli:main

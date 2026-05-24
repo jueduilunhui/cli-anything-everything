@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: cli-anything-everything
+Version: 1.0.0
+Summary: Agent-native CLI for Everything file search (Windows, WSL-ready, JSON output)
+Author-email: zero <zero@example.com>
+License: MIT
+Project-URL: Homepage, https://www.voidtools.com
+Project-URL: Repository, https://github.com/your-username/cli-anything-everything
+Keywords: everything,file-search,cli-anything,agent-native,windows
+Classifier: Development Status :: 4 - Beta
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: Microsoft :: Windows
+Classifier: Operating System :: POSIX :: Linux
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Requires-Python: >=3.10
+Requires-Dist: click>=8.0
+Requires-Dist: prompt-toolkit>=3.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Requires-Dist: pytest-cov; extra == "dev"
